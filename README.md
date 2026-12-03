@@ -1,16 +1,19 @@
 # Janki Vyas
 
-### Executive Presentation Designer · Data Storyteller · Static Web Prototype Specialist
+### Senior Enterprise Architect · Fine-Arts Visual Designer · Data Storyteller
 
-#### Most designers make pretty slides but don't understand your tech. 
+#### Most designers make pretty slides but don't understand your tech.
+
 #### Most engineers understand your tech but create cluttered walls of text. I bridge both worlds.
 
-With 12+ years in enterprise solutions and data architecture (AWS, Snowflake, complex systems) paired with classical training in fine arts and visual composition, I design high-stakes pitch decks, technical visualizers, and interactive web experiences that make complex products effortless to understand.
-What I build for technical founders, product teams, and consultants:
-- Executive & Investor Pitch Decks: Turning dense technical roadmaps and data stories into clear, persuasive narratives.
-- Technical & System Visuals: Transforming tangled architecture and data workflows into clean, boardroom-ready diagrams.
-- Bespoke Scrollytelling & Static Websites: Crafting fast, editorial web experiences with custom visual direction (Figma, HTML/CSS/GSAP, GitHub Pages).
-You won't have to spend hours explaining what your platform does—I already speak your language, and I translate it into visuals that win buy-in.
+With 12+ years across enterprise architecture, AWS, Snowflake, data engineering, and complex systems—combined with fine-arts training—I turn technical material into clear, persuasive presentations, reports, and web experiences.
+
+- Executive presentations and decision-ready pitch decks
+
+- Technical architecture, data, and system visuals
+
+- Bespoke scrollytelling and static web prototypes
+
 <p>
   <a href="https://jankivyas.github.io/"><strong>Visit My Portfolio</strong></a>
   &nbsp;·&nbsp;
@@ -19,89 +22,60 @@ You won't have to spend hours explaining what your platform does—I already spe
   <a href="https://www.upwork.com/nx/search/talent/?q=PowerPoint%20Presentation"><strong>Hire Me on Upwork</strong></a>
 </p>
 
+![Portfolio Preview](assets/preview.png)
+
 ---
 
-## ✦ What I Create
+## ✦ What I Create & Where It Fits
 
-| Service | What clients receive |
-|---|---|
-| **Executive Presentation Design** | Polished, decision-ready PowerPoint decks with consistent layouts, refined typography, executive summaries, charts, diagrams, and clear story flow. |
-| **Data Storytelling & Business Summaries** | Complex data translated into concise narratives, insightful visuals, dashboards, and presentation-ready summaries for stakeholders and leaders. |
-| **Static Website Prototypes** | Clean, responsive portfolio and concept websites built to communicate an offer, product, or idea—ideal for pitches, campaigns, and quick validation. |
-| **Pitch & Proposal Decks** | Persuasive business decks that establish credibility, communicate value, and keep attention focused on the next step. |
-| **Enterprise Visual Systems** | Structured slide systems, templates, reusable layouts, and visual standards that help teams present with confidence and consistency. |
-| **Visual Art & Brand Detail** | Thoughtful color, composition, iconography, and visual detail informed by professional design craft and fine-arts practice. |
+| Service | Best For | Deliverable |
+|---|---|---|
+| **Executive Presentation Design** | Leadership, sales, investor, and technical audiences | Polished presentation decks with clear narratives, charts, diagrams, and executive summaries |
+| **Technical & Data Storytelling** | Architecture reviews, quarterly reports, product planning, and performance updates | Concise visual explanations, reports, dashboards, and data-led decision documents |
+| **Static Web & Scrollytelling Prototypes** | Portfolios, campaigns, product concepts, and editorial experiences | Responsive HTML/CSS/JS websites and GitHub Pages prototypes |
+| **Visual Systems & Templates** | Teams that need consistency across recurring presentations or reports | Reusable slide systems, templates, page structures, and visual standards |
 
 ---
 
 ## ✦ Why Clients Work With Me
 
-### Clarity over decoration
-I structure information before styling it—so every slide and page communicates a clear point of view.
-
-### Enterprise understanding
-My background includes Snowflake, AWS, data engineering, platform architecture, and solutions architecture. I understand technical material and can communicate it for executive, sales, and cross-functional audiences.
-
-### Calm, reliable collaboration
-Clear scope, thoughtful feedback, disciplined revisions, and dependable delivery.
-
-### Creative craft
-Strong visual judgment from an established fine-arts background brings warmth and originality to otherwise technical or data-heavy work.
+- **Clarity over decoration:** I structure the story before refining the visuals.
+- **Enterprise understanding:** I translate AWS, Snowflake, data, platforms, and solutions architecture for technical and executive audiences.
+- **Creative craft:** Fine-arts training brings composition, color, and visual judgment to complex material.
+- **Reliable collaboration:** Scope, feedback, revisions, and delivery stay clear and focused.
 
 ---
 
-## ✦ Ideal Projects
+## ✦ Portfolio
 
-- Executive and leadership presentations
-- Investor and sales pitch decks
-- Quarterly, operational, and performance summaries
-- Data-rich presentations and visual narratives
-- Architecture and technical concept storytelling
-- Static portfolio, brochure, and landing-page prototypes
-- PowerPoint template and slide-library development
-
----
-
-## ✦ Explore the Portfolio
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://jankivyas.github.io/"><strong>🏠 Home</strong></a><br>
-      Overview of my capabilities, work approach, and professional positioning.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://jankivyas.github.io/work.html"><strong>◧ Selected Work</strong></a><br>
-      Presentation, storytelling, and static web design projects.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://jankivyas.github.io/about.html"><strong>◎ About</strong></a><br>
-      My enterprise background, creative practice, and approach to work.
-    </td>
-  </tr>
-</table>
-
-### Direct links
-
-- [Live portfolio — index.html](https://jankivyas.github.io/index.html)
-- [Selected work — work.html](https://jankivyas.github.io/work.html)
-- [About Janki — about.html](https://jankivyas.github.io/about.html)
-- [GitHub repository](https://github.com/JankiVyas/jankivyas.github.io)
+| Page | Purpose |
+|---|---|
+| [Home](https://jankivyas.github.io/) | Portfolio overview and positioning |
+| [Selected Work](https://jankivyas.github.io/work.html) | Presentation, report, and website collections |
+| [Presentations](https://jankivyas.github.io/presentations.html) | Interactive executive and strategy presentations |
+| [Reports](https://jankivyas.github.io/reports.html) | One-page leadership and data storytelling reports |
+| [Website Prototypes](https://jankivyas.github.io/websites.html) | Static web and scrollytelling concepts |
+| [About](https://jankivyas.github.io/about.html) | Enterprise and fine-arts background |
+| [GitHub Repository](https://github.com/JankiVyas/jankivyas.github.io) | Source files and project history |
 
 ---
 
 ## ✦ How We Can Work Together
 
-1. **Share the objective** — Who is the audience, and what decision or action should the work support?
-2. **Send the source material** — Slides, reports, data, brand files, notes, or rough concepts are all welcome.
-3. **Review the clear direction** — I establish the structure and visual approach before final production.
-4. **Receive polished work** — Organized, consistent, and ready for its intended audience.
+1. **Define the objective** — Audience, decision, and desired outcome.
+2. **Share the source material** — Decks, reports, data, brand files, notes, or rough ideas.
+3. **Review the direction** — Structure and visual approach are aligned before production.
+4. **Receive the finished work** — Polished, consistent, and ready for its audience.
+
+---
+
+## ✦ Site Architecture & Tech Stack
+
+This portfolio uses semantic HTML, modular CSS, and lightweight JavaScript for responsive layouts, accessible navigation, interactive presentations, scroll reveals, and print-to-PDF views. It is deployed on GitHub Pages without a framework or build dependency, making the implementation easy for technical recruiters to inspect and maintain.
 
 ---
 
 ## Let’s Create Something Clear and Compelling
-
-Have a deck, data summary, or static website that needs stronger structure and presentation quality?
 
 <p>
   <a href="https://www.upwork.com/nx/search/talent/?q=PowerPoint%20Presentation"><strong>→ Hire Me on Upwork</strong></a>
@@ -109,6 +83,4 @@ Have a deck, data summary, or static website that needs stronger structure and p
   <a href="https://jankivyas.github.io/work.html"><strong>View My Work</strong></a>
 </p>
 
----
-
-<sub>Executive Presentation Design · Data Storytelling · Static Web Prototypes</sub>
+<sub>Senior Enterprise Architecture · Fine-Arts Visual Design · Data Storytelling · Static Web Prototypes</sub>
