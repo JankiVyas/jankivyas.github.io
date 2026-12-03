@@ -6,8 +6,7 @@
   <meta name="theme-color" content="#202326">
   <meta name="description" content="Configure a project brief for presentations, reports, websites, or visual systems with Janki Vyas.">
   <title>Project Brief Configurator — Janki Vyas</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="intake.css">
@@ -15,111 +14,54 @@
 </head>
 <body class="intake-page">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="wordmark" href="index.html" aria-label="Janki Vyas home">Janki Vyas</a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="work.html">Selected work</a>
-        <a href="about.html">About</a>
-        <a class="nav-cta" href="https://www.upwork.com/nx/search/talent/?q=Janki%20Vyas" target="_blank" rel="noopener noreferrer">Hire on Upwork ↗</a>
-      </nav>
+  <header class="site-header"><div class="container header-inner"><a class="wordmark" href="index.html" aria-label="Janki Vyas home">Janki Vyas</a><nav class="site-nav" aria-label="Main navigation"><a href="work.html">Selected work</a><a href="about.html">About</a><a class="nav-cta" href="index.html">← Back to Portfolio</a></nav></div></header>
+  <main id="main" class="intake-main"><div class="container">
+    <section class="intake-hero"><a class="back-link" href="index.html">← Back to Portfolio</a><p class="eyebrow">PROJECT BRIEF CONFIGURATOR</p><h1>Define Your Project <em>Blueprint.</em></h1><p class="intake-subtitle">Choose a deliverable track to tailor the questions to your project’s exact scope.</p></section>
+    <div class="intake-layout">
+      <form id="project-intake" class="intake-form" novalidate>
+        <section class="form-step" aria-labelledby="step-track-title"><div class="step-heading"><span class="step-index">01</span><div><p class="eyebrow">START WITH THE FORMAT</p><h2 id="step-track-title">Select deliverable track</h2></div></div><fieldset class="track-grid"><legend class="visually-hidden">Choose a deliverable track</legend>
+          <label class="track-card" data-track="deck"><input type="radio" name="track" value="deck" checked><span class="track-card-top"><span class="track-number">TRACK / 01</span><span class="track-check" aria-hidden="true">✓</span></span><strong>Executive / Technical Presentation</strong><span>Investor decks, architecture overviews, keynote narratives.</span></label>
+          <label class="track-card" data-track="report"><input type="radio" name="track" value="report"><span class="track-card-top"><span class="track-number">TRACK / 02</span><span class="track-check" aria-hidden="true">✓</span></span><strong>1-Page Data or Strategy Report</strong><span>Leadership snapshots, KPI scorecards, executive memos.</span></label>
+          <label class="track-card" data-track="web"><input type="radio" name="track" value="web"><span class="track-card-top"><span class="track-number">TRACK / 03</span><span class="track-check" aria-hidden="true">✓</span></span><strong>Static Website / Scrollytelling Prototype</strong><span>Editorial portfolios, product launches, interactive web stories.</span></label>
+          <label class="track-card" data-track="visuals"><input type="radio" name="track" value="visuals"><span class="track-card-top"><span class="track-number">TRACK / 04</span><span class="track-check" aria-hidden="true">✓</span></span><strong>Visual System &amp; Custom Diagrams</strong><span>System architecture diagrams, reusable slide templates, brand visuals.</span></label>
+        </fieldset></section>
+        <section class="form-step" aria-labelledby="step-blueprint-title"><div class="step-heading"><span class="step-index">02</span><div><p class="eyebrow">TELL ME WHAT IT NEEDS TO DO</p><h2 id="step-blueprint-title">Project blueprint</h2></div></div>
+          <fieldset class="track-panel" data-panel="deck"><legend>Presentation scope</legend><div class="field-grid">
+            <label class="field"><span>Primary audience</span><select name="presentation_audience"><option value="">Select audience</option><option>Investors / Board</option><option>Enterprise Clients</option><option>Internal Leadership</option><option>Technical Team</option></select></label>
+            <fieldset class="field choice-field"><legend>Approximate slide count</legend><div class="pill-options"><label><input type="radio" name="slide_count" value="Less than 10 slides"><span>&lt; 10 slides</span></label><label><input type="radio" name="slide_count" value="10–20 slides"><span>10–20 slides</span></label><label><input type="radio" name="slide_count" value="20+ slides"><span>20+ slides</span></label></div></fieldset>
+            <fieldset class="field choice-field field-wide"><legend>Current material state</legend><div class="pill-options"><label><input type="radio" name="material_state" value="Raw notes or documents"><span>Raw notes/docs</span></label><label><input type="radio" name="material_state" value="Existing rough deck"><span>Existing rough deck</span></label><label><input type="radio" name="material_state" value="Data or architecture specs only"><span>Data/Architecture specs only</span></label></div></fieldset>
+          </div></fieldset>
+          <fieldset class="track-panel" data-panel="report" hidden disabled><legend>Report scope</legend><div class="field-grid">
+            <label class="field"><span>Report purpose</span><select name="report_purpose" disabled><option value="">Select purpose</option><option>Financial / Operational KPI Snapshot</option><option>Executive Decision Memo</option><option>Technical / Audit Scorecard</option><option>Research Synthesis</option></select></label>
+            <fieldset class="field choice-field"><legend>Primary data format</legend><div class="pill-options"><label><input type="radio" name="data_format" value="Excel / CSV" disabled><span>Excel/CSV</span></label><label><input type="radio" name="data_format" value="SQL / BI exports" disabled><span>SQL/BI exports</span></label><label><input type="radio" name="data_format" value="Unstructured documents" disabled><span>Unstructured docs</span></label><label><input type="radio" name="data_format" value="Research needed" disabled><span>Needs research</span></label></div></fieldset>
+            <label class="field field-wide"><span>Key decision or metric to highlight</span><input type="text" name="key_decision" placeholder="What should a reader understand or decide?" disabled></label>
+          </div></fieldset>
+          <fieldset class="track-panel" data-panel="web" hidden disabled><legend>Website scope</legend><div class="field-grid">
+            <fieldset class="field choice-field field-wide"><legend>Site scope</legend><div class="pill-options"><label><input type="radio" name="site_scope" value="Single scrollytelling page" disabled><span>Single Scrollytelling Page</span></label><label><input type="radio" name="site_scope" value="3–5 page portfolio / studio" disabled><span>3–5 Page Portfolio/Studio</span></label><label><input type="radio" name="site_scope" value="Product microsite" disabled><span>Product Microsite</span></label></div></fieldset>
+            <label class="field"><span>Content &amp; visual readiness</span><select name="content_readiness" disabled><option value="">Select readiness</option><option>Copy &amp; visuals ready</option><option>Copy ready / need art direction</option><option>Starting from scratch</option></select></label>
+            <fieldset class="field choice-field"><legend>Required features</legend><div class="check-options"><label><input type="checkbox" name="web_features[]" value="Contact / intake form" disabled><span>Contact/Intake Form</span></label><label><input type="checkbox" name="web_features[]" value="Scroll animations" disabled><span>Scroll Animations</span></label><label><input type="checkbox" name="web_features[]" value="Custom domain setup" disabled><span>Custom Domain Setup</span></label></div></fieldset>
+          </div></fieldset>
+          <fieldset class="track-panel" data-panel="visuals" hidden disabled><legend>Visual system scope</legend><div class="field-grid">
+            <label class="field"><span>Deliverable type</span><select name="visual_deliverable" disabled><option value="">Select deliverable</option><option>Cloud/Data Architecture Diagrams</option><option>Reusable PowerPoint/Figma System</option><option>Custom Editorial Illustrations</option></select></label>
+            <fieldset class="field choice-field"><legend>Technical complexity</legend><div class="pill-options"><label><input type="radio" name="complexity" value="High-level executive" disabled><span>High-level Executive</span></label><label><input type="radio" name="complexity" value="Detailed system / engineering" disabled><span>Detailed System/Engineering</span></label><label><input type="radio" name="complexity" value="Mixed audience" disabled><span>Mixed Audience</span></label></div></fieldset>
+            <fieldset class="field choice-field field-wide"><legend>Existing brand guidelines</legend><div class="pill-options"><label><input type="radio" name="brand_guidelines" value="Strict brand book" disabled><span>Strict brand book</span></label><label><input type="radio" name="brand_guidelines" value="Loose preferences" disabled><span>Loose preferences</span></label><label><input type="radio" name="brand_guidelines" value="Create new visual direction" disabled><span>Create new visual direction</span></label></div></fieldset>
+          </div></fieldset>
+        </section>
+        <section class="form-step" aria-labelledby="step-details-title"><div class="step-heading"><span class="step-index">03</span><div><p class="eyebrow">THE PRACTICAL DETAILS</p><h2 id="step-details-title">Core details &amp; source material</h2></div></div><div class="field-grid">
+          <label class="field"><span>Full name <b aria-hidden="true">*</b></span><input type="text" name="name" autocomplete="name" required></label>
+          <label class="field"><span>Work email <b aria-hidden="true">*</b></span><input type="email" name="email" autocomplete="email" required></label>
+          <label class="field"><span>Company / role</span><input type="text" name="company_role" autocomplete="organization-title"></label>
+          <label class="field"><span>Target timeline</span><select name="timeline"><option value="">Select timeline</option><option>Urgent — less than 1 week</option><option>2–3 weeks</option><option>1+ month</option><option>Flexible</option></select></label>
+          <label class="field field-wide"><span>Estimated budget tier</span><select name="budget"><option value="">Select a range</option><option>Less than $500</option><option>$500 – $1,500</option><option>$1,500 – $3,500</option><option>$3,500+</option></select></label>
+          <div class="field field-wide email-attachment-note"><span>Source files</span><p>When your email draft opens, attach relevant files directly there—such as PDFs, presentations, spreadsheets, documents, images, or ZIP archives.</p></div>
+          <label class="field field-wide"><span>Or paste a link to Google Drive, Figma, Notion, or an existing deck</span><input type="url" name="source_link" placeholder="https://…"></label>
+          <label class="field field-wide"><span>Anything else I should know?</span><textarea name="project_context" rows="4" placeholder="Goals, constraints, stakeholders, or context that will help scope the work."></textarea></label>
+        </div><p class="form-error" id="form-error" role="alert" hidden></p></section>
+      </form>
+      <aside class="brief-card" aria-labelledby="brief-title"><div class="brief-card-head"><span class="spec-code">PROJECT / SPECIFICATION</span><span class="live-indicator"><i></i> LIVE</span></div><h2 id="brief-title">Your project brief</h2><p class="brief-intro">A working snapshot, updated as you shape the scope.</p><dl class="brief-list"><div><dt>Selected track</dt><dd id="summary-track">Executive / Technical Presentation</dd></div><div><dt>Scope parameters</dt><dd id="summary-scope">Add audience, size, and material state</dd></div><div><dt>Timeline</dt><dd id="summary-timeline">Not specified</dd></div><div><dt>Budget tier</dt><dd id="summary-budget">Not specified</dd></div><div><dt>Source material</dt><dd id="summary-source">Attach files in your email draft or add a link</dd></div></dl><button class="submit-button" id="submit-brief" type="submit" form="project-intake"><span class="submit-label">Generate &amp; Send Project Brief <span aria-hidden="true">→</span></span></button><p class="privacy-note">Your brief is prepared in your email app; nothing is sent to a third-party form service.</p><p class="upwork-note">Prefer contract escrow? <a href="https://www.upwork.com/nx/search/talent/?q=Janki%20Vyas" target="_blank" rel="noopener noreferrer">Invite me directly on Upwork →</a></p></aside>
     </div>
-  </header>
-
-  <main id="main" class="intake-main">
-    <div class="container">
-      <section class="intake-hero">
-        <a class="back-link" href="index.html">← Back to Portfolio</a>
-        <p class="eyebrow">PROJECT BRIEF CONFIGURATOR</p>
-        <h1>Define Your Project <em>Blueprint.</em></h1>
-        <p class="intake-subtitle">Choose a deliverable track to tailor the questions to your project’s exact scope.</p>
-      </section>
-
-      <div class="intake-layout">
-        <form id="project-intake" class="intake-form" action="https://api.web3forms.com/submit" method="POST" enctype="multipart/form-data" novalidate>
-          <!-- Replace this placeholder with your Web3Forms access key before accepting submissions. -->
-          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
-          <input type="hidden" name="subject" value="New project brief — Janki Vyas portfolio">
-          <input type="hidden" name="from_name" value="Janki Vyas Portfolio Intake">
-          <input type="hidden" name="track_label" id="track-label-field" value="Executive / Technical Presentation">
-
-          <section class="form-step" aria-labelledby="step-track-title">
-            <div class="step-heading"><span class="step-index">01</span><div><p class="eyebrow">START WITH THE FORMAT</p><h2 id="step-track-title">Select deliverable track</h2></div></div>
-            <fieldset class="track-grid">
-              <legend class="visually-hidden">Choose a deliverable track</legend>
-              <label class="track-card" data-track="deck"><input type="radio" name="track" value="deck" checked><span class="track-card-top"><span class="track-number">TRACK / 01</span><span class="track-check" aria-hidden="true">✓</span></span><strong>Executive / Technical Presentation</strong><span>Investor decks, architecture overviews, keynote narratives.</span></label>
-              <label class="track-card" data-track="report"><input type="radio" name="track" value="report"><span class="track-card-top"><span class="track-number">TRACK / 02</span><span class="track-check" aria-hidden="true">✓</span></span><strong>1-Page Data or Strategy Report</strong><span>Leadership snapshots, KPI scorecards, executive memos.</span></label>
-              <label class="track-card" data-track="web"><input type="radio" name="track" value="web"><span class="track-card-top"><span class="track-number">TRACK / 03</span><span class="track-check" aria-hidden="true">✓</span></span><strong>Static Website / Scrollytelling Prototype</strong><span>Editorial portfolios, product launches, interactive web stories.</span></label>
-              <label class="track-card" data-track="visuals"><input type="radio" name="track" value="visuals"><span class="track-card-top"><span class="track-number">TRACK / 04</span><span class="track-check" aria-hidden="true">✓</span></span><strong>Visual System &amp; Custom Diagrams</strong><span>System architecture diagrams, reusable slide templates, brand visuals.</span></label>
-            </fieldset>
-          </section>
-
-          <section class="form-step" aria-labelledby="step-blueprint-title">
-            <div class="step-heading"><span class="step-index">02</span><div><p class="eyebrow">TELL ME WHAT IT NEEDS TO DO</p><h2 id="step-blueprint-title">Project blueprint</h2></div></div>
-            <fieldset class="track-panel" data-panel="deck"><legend>Presentation scope</legend><div class="field-grid">
-              <label class="field"><span>Primary audience</span><select name="presentation_audience"><option value="">Select audience</option><option>Investors / Board</option><option>Enterprise Clients</option><option>Internal Leadership</option><option>Technical Team</option></select></label>
-              <fieldset class="field choice-field"><legend>Approximate slide count</legend><div class="pill-options"><label><input type="radio" name="slide_count" value="Less than 10 slides"><span>&lt; 10 slides</span></label><label><input type="radio" name="slide_count" value="10–20 slides"><span>10–20 slides</span></label><label><input type="radio" name="slide_count" value="20+ slides"><span>20+ slides</span></label></div></fieldset>
-              <fieldset class="field choice-field field-wide"><legend>Current material state</legend><div class="pill-options"><label><input type="radio" name="material_state" value="Raw notes or documents"><span>Raw notes/docs</span></label><label><input type="radio" name="material_state" value="Existing rough deck"><span>Existing rough deck</span></label><label><input type="radio" name="material_state" value="Data or architecture specs only"><span>Data/Architecture specs only</span></label></div></fieldset>
-            </div></fieldset>
-
-            <fieldset class="track-panel" data-panel="report" hidden disabled><legend>Report scope</legend><div class="field-grid">
-              <label class="field"><span>Report purpose</span><select name="report_purpose" disabled><option value="">Select purpose</option><option>Financial / Operational KPI Snapshot</option><option>Executive Decision Memo</option><option>Technical / Audit Scorecard</option><option>Research Synthesis</option></select></label>
-              <fieldset class="field choice-field"><legend>Primary data format</legend><div class="pill-options"><label><input type="radio" name="data_format" value="Excel / CSV" disabled><span>Excel/CSV</span></label><label><input type="radio" name="data_format" value="SQL / BI exports" disabled><span>SQL/BI exports</span></label><label><input type="radio" name="data_format" value="Unstructured documents" disabled><span>Unstructured docs</span></label><label><input type="radio" name="data_format" value="Research needed" disabled><span>Needs research</span></label></div></fieldset>
-              <label class="field field-wide"><span>Key decision or metric to highlight</span><input type="text" name="key_decision" placeholder="What should a reader understand or decide?" disabled></label>
-            </div></fieldset>
-
-            <fieldset class="track-panel" data-panel="web" hidden disabled><legend>Website scope</legend><div class="field-grid">
-              <fieldset class="field choice-field field-wide"><legend>Site scope</legend><div class="pill-options"><label><input type="radio" name="site_scope" value="Single scrollytelling page" disabled><span>Single Scrollytelling Page</span></label><label><input type="radio" name="site_scope" value="3–5 page portfolio / studio" disabled><span>3–5 Page Portfolio/Studio</span></label><label><input type="radio" name="site_scope" value="Product microsite" disabled><span>Product Microsite</span></label></div></fieldset>
-              <label class="field"><span>Content &amp; visual readiness</span><select name="content_readiness" disabled><option value="">Select readiness</option><option>Copy &amp; visuals ready</option><option>Copy ready / need art direction</option><option>Starting from scratch</option></select></label>
-              <fieldset class="field choice-field"><legend>Required features</legend><div class="check-options"><label><input type="checkbox" name="web_features[]" value="Contact / intake form" disabled><span>Contact/Intake Form</span></label><label><input type="checkbox" name="web_features[]" value="Scroll animations" disabled><span>Scroll Animations</span></label><label><input type="checkbox" name="web_features[]" value="Custom domain setup" disabled><span>Custom Domain Setup</span></label></div></fieldset>
-            </div></fieldset>
-
-            <fieldset class="track-panel" data-panel="visuals" hidden disabled><legend>Visual system scope</legend><div class="field-grid">
-              <label class="field"><span>Deliverable type</span><select name="visual_deliverable" disabled><option value="">Select deliverable</option><option>Cloud/Data Architecture Diagrams</option><option>Reusable PowerPoint/Figma System</option><option>Custom Editorial Illustrations</option></select></label>
-              <fieldset class="field choice-field"><legend>Technical complexity</legend><div class="pill-options"><label><input type="radio" name="complexity" value="High-level executive" disabled><span>High-level Executive</span></label><label><input type="radio" name="complexity" value="Detailed system / engineering" disabled><span>Detailed System/Engineering</span></label><label><input type="radio" name="complexity" value="Mixed audience" disabled><span>Mixed Audience</span></label></div></fieldset>
-              <fieldset class="field choice-field field-wide"><legend>Existing brand guidelines</legend><div class="pill-options"><label><input type="radio" name="brand_guidelines" value="Strict brand book" disabled><span>Strict brand book</span></label><label><input type="radio" name="brand_guidelines" value="Loose preferences" disabled><span>Loose preferences</span></label><label><input type="radio" name="brand_guidelines" value="Create new visual direction" disabled><span>Create new visual direction</span></label></div></fieldset>
-            </div></fieldset>
-          </section>
-
-          <section class="form-step" aria-labelledby="step-details-title">
-            <div class="step-heading"><span class="step-index">03</span><div><p class="eyebrow">THE PRACTICAL DETAILS</p><h2 id="step-details-title">Core details &amp; source material</h2></div></div>
-            <div class="field-grid">
-              <label class="field"><span>Full name <b aria-hidden="true">*</b></span><input type="text" name="name" autocomplete="name" required></label>
-              <label class="field"><span>Work email <b aria-hidden="true">*</b></span><input type="email" name="email" autocomplete="email" required></label>
-              <label class="field"><span>Company / role</span><input type="text" name="company_role" autocomplete="organization-title"></label>
-              <label class="field"><span>Target timeline</span><select name="timeline"><option value="">Select timeline</option><option>Urgent — less than 1 week</option><option>2–3 weeks</option><option>1+ month</option><option>Flexible</option></select></label>
-              <label class="field field-wide"><span>Estimated budget tier</span><select name="budget"><option value="">Select a range</option><option>Less than $500</option><option>$500 – $1,500</option><option>$1,500 – $3,500</option><option>$3,500+</option></select></label>
-              <div class="field field-wide"><span>Attach source material <small>(optional · max 5 MB)</small></span><label class="dropzone" id="dropzone" for="attachment"><input id="attachment" type="file" name="attachment" accept=".pdf,.pptx,.docx,.xlsx,.csv,.png,.jpg,.zip"><span class="upload-icon" aria-hidden="true">↑</span><strong>Drop a file here or browse</strong><span class="file-types">PDF, PPTX, DOCX, XLSX, CSV, PNG, JPG, ZIP</span><span id="file-status" class="file-status" aria-live="polite">No file selected</span></label></div>
-              <label class="field field-wide"><span>Or paste a link to Google Drive, Figma, Notion, or an existing deck</span><input type="url" name="source_link" placeholder="https://…"></label>
-              <label class="field field-wide"><span>Anything else I should know?</span><textarea name="project_context" rows="4" placeholder="Goals, constraints, stakeholders, or context that will help scope the work."></textarea></label>
-            </div>
-            <p class="form-error" id="form-error" role="alert" hidden></p>
-          </section>
-        </form>
-
-        <aside class="brief-card" aria-labelledby="brief-title">
-          <div class="brief-card-head"><span class="spec-code">PROJECT / SPECIFICATION</span><span class="live-indicator"><i></i> LIVE</span></div>
-          <h2 id="brief-title">Your project brief</h2>
-          <p class="brief-intro">A working snapshot, updated as you shape the scope.</p>
-          <dl class="brief-list">
-            <div><dt>Selected track</dt><dd id="summary-track">Executive / Technical Presentation</dd></div>
-            <div><dt>Scope parameters</dt><dd id="summary-scope">Add audience, size, and material state</dd></div>
-            <div><dt>Timeline</dt><dd id="summary-timeline">Not specified</dd></div>
-            <div><dt>Budget tier</dt><dd id="summary-budget">Not specified</dd></div>
-            <div><dt>Source material</dt><dd id="summary-source">No file or link added</dd></div>
-          </dl>
-          <button class="submit-button" id="submit-brief" type="submit" form="project-intake"><span class="submit-label">Submit Project Brief <span aria-hidden="true">→</span></span><span class="submit-loading" hidden><i></i> Sending brief…</span></button>
-          <p class="privacy-note">Your details and source material are used only to review and respond to this project brief.</p>
-          <p class="upwork-note">Prefer contract escrow? <a href="https://www.upwork.com/nx/search/talent/?q=Janki%20Vyas" target="_blank" rel="noopener noreferrer">Invite me directly on Upwork →</a></p>
-        </aside>
-      </div>
-
-      <section id="success-state" class="success-state" tabindex="-1" hidden>
-        <p class="eyebrow">BRIEF RECEIVED</p><h2>Thank you — your project is in the queue.</h2><p>Your brief has been sent successfully. I’ll review the scope and follow up using the email you provided.</p><a class="button button-dark" href="index.html">Return to portfolio →</a>
-      </section>
-    </div>
-  </main>
-
+    <section id="success-state" class="success-state" tabindex="-1" aria-labelledby="success-title" hidden><p class="eyebrow">PROJECT BRIEF READY</p><h2 id="success-title">Your project specification is ready.</h2><p class="success-copy">An email draft should open with this brief. Attach any source files directly to that email before sending.</p><label class="field brief-output-label" for="formatted-brief"><span>Formatted project brief</span><textarea id="formatted-brief" rows="18" readonly></textarea></label><div class="confirmation-actions"><button class="button button-dark" id="copy-brief" type="button">Copy Brief to Clipboard</button><button class="button button-outline" id="reopen-email" type="button">Re-open Email App</button><span id="copy-feedback" class="copy-feedback" aria-live="polite"></span></div></section>
+  </div></main>
   <footer class="site-footer"><div class="container footer-inner"><a class="wordmark" href="index.html">Janki Vyas</a><p>Enterprise architecture · Visual design</p><div class="footer-links"><a href="work.html">Work</a><a href="about.html">About</a><a href="intake.html">Project brief</a></div><small>© 2026 Janki Vyas</small></div></footer>
 </body>
 </html>
