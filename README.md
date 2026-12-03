@@ -2,10 +2,15 @@
 
 ### Executive Presentation Designer · Data Storyteller · Static Web Prototype Specialist
 
-I turn complex information into clear, polished presentations and digital experiences. With **12+ years of enterprise IT experience** across data engineering, Snowflake, AWS, platform architecture, and solutions architecture, I bring the rigor of an enterprise specialist to the design needs of modern teams.
+#### Most designers make pretty slides but don't understand your tech. 
+#### Most engineers understand your tech but create cluttered walls of text. I bridge both worlds.
 
-My fine-arts background in **charcoal, oil, and watercolor** adds an additional eye for composition, balance, color, and visual hierarchy—helping every slide and interface feel purposeful, credible, and easy to understand.
-
+With 12+ years in enterprise solutions and data architecture (AWS, Snowflake, complex systems) paired with classical training in fine arts and visual composition, I design high-stakes pitch decks, technical visualizers, and interactive web experiences that make complex products effortless to understand.
+What I build for technical founders, product teams, and consultants:
+- Executive & Investor Pitch Decks: Turning dense technical roadmaps and data stories into clear, persuasive narratives.
+- Technical & System Visuals: Transforming tangled architecture and data workflows into clean, boardroom-ready diagrams.
+- Bespoke Scrollytelling & Static Websites: Crafting fast, editorial web experiences with custom visual direction (Figma, HTML/CSS/GSAP, GitHub Pages).
+You won't have to spend hours explaining what your platform does—I already speak your language, and I translate it into visuals that win buy-in.
 <p>
   <a href="https://jankivyas.github.io/"><strong>Visit My Portfolio</strong></a>
   &nbsp;·&nbsp;
